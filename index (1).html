@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Raízes do Respeito: religiões de matriz africana</title>
+<meta name="description" content="Aprenda sobre orixás, Candomblé, Umbanda, o culto, os adereços e os rituais das religiões de matriz africana no Brasil.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+--bg:#FAFBFF;--card:#fff;--ink:#1A1C2B;--muted:#555B73;--line:#DDE1EE;--accent:#2F5BD3;--gold:#E0A81E;--pc:#2F5BD3;
+--serif:"Young Serif",Georgia,serif;--sans:"Work Sans",system-ui,-apple-system,"Segoe UI",sans-serif}
+:root[data-theme="dark"]{--bg:#0F1220;--card:#181C30;--ink:#ECEEF5;--muted:#A7ADC4;--line:#2C3252;--accent:#B5C0F5}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 70px);height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.05rem/1.7 var(--sans);-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
+a{color:var(--accent)}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.wrap{max-width:1000px;margin:0 auto;padding:0 clamp(1.1rem,4vw,2rem)}
+header.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--bg);border-bottom:1px solid var(--line)}
+header.top .wrap{display:flex;align-items:center;gap:1rem;height:58px}
+.brand{font:1.15rem var(--serif);color:var(--ink);text-decoration:none;white-space:nowrap}
+nav{display:flex;gap:.3rem;overflow-x:auto;scrollbar-width:none;margin-left:auto}
+nav::-webkit-scrollbar{display:none}
+nav a{color:var(--muted);text-decoration:none;font-size:.93rem;font-weight:500;white-space:nowrap;padding:.35rem .75rem;border-radius:999px;border:2px solid transparent}
+nav a:hover{color:var(--ink);border-color:var(--line)}
+nav a[aria-current="page"]{background:var(--pc);color:#fff}
+#th{font:500 .85rem var(--sans);background:var(--card);color:var(--ink);border:2px solid var(--line);border-radius:999px;padding:.3rem .8rem;cursor:pointer;white-space:nowrap}
+.ban{color:#fff;background:linear-gradient(45deg,transparent 48%,rgba(255,255,255,.12) 49% 51%,transparent 52%) 0 0/44px 44px,linear-gradient(-45deg,transparent 48%,rgba(255,255,255,.12) 49% 51%,transparent 52%) 0 0/44px 44px,linear-gradient(135deg,var(--pc),color-mix(in srgb,var(--pc) 60%,#000))}
+.ban .wrap{padding-top:clamp(2.4rem,7vw,4.5rem);padding-bottom:clamp(2.2rem,6vw,3.8rem)}
+.ban h1{font:clamp(2.2rem,6.5vw,4rem)/1.08 var(--serif);margin:0 0 .8rem;font-weight:400}
+.ban p{margin:0;max-width:58ch;font-size:1.12rem;opacity:.95}
+.hero{background:radial-gradient(circle at 88% 12%,#FFD36B,transparent 38%),radial-gradient(circle at 8% 90%,#9BE0C0,transparent 40%),radial-gradient(circle at 55% 100%,#B9C7FF,transparent 42%),var(--bg)}
+:root[data-theme="dark"] .hero{background:radial-gradient(circle at 88% 12%,rgba(224,168,30,.35),transparent 38%),radial-gradient(circle at 8% 90%,rgba(46,158,107,.3),transparent 40%),var(--bg)}
+.hero .wrap{padding-top:clamp(3rem,9vw,6.5rem);padding-bottom:clamp(2.6rem,7vw,4.5rem)}
+.hero h1{font:clamp(2.5rem,8vw,5.2rem)/1.05 var(--serif);margin:0 0 1.2rem;max-width:15ch;font-weight:400}
+.hero p{max-width:56ch;font-size:1.18rem;color:var(--muted);margin:0 0 1.6rem}
+.band{height:12px;background:repeating-linear-gradient(90deg,#E0A81E 0 30px,#fff 30px 42px,#C0392B 42px 72px,#fff 72px 84px,#2E9E6B 84px 114px,#fff 114px 126px)}
+main .wrap{padding-top:2.4rem;padding-bottom:3.5rem}
+.b{font:600 1rem var(--sans);color:#fff;background:var(--pc);border:0;border-radius:6px;padding:.7rem 1.2rem;cursor:pointer;text-decoration:none;display:inline-block}
+.b.o{background:var(--card);color:var(--ink);border:2px solid var(--line)}
+.b:hover{filter:brightness(1.08)}
+.b:disabled{opacity:.55;cursor:default}
+.tiles{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(215px,1fr));margin:0 0 2rem}
+.tile{display:block;text-decoration:none;color:var(--ink);background:var(--card);border:2px solid var(--line);border-top:8px solid var(--pc);border-radius:8px;padding:1.1rem 1.2rem;transition:transform .15s,box-shadow .15s}
+.tile:hover{transform:translateY(-4px);box-shadow:0 10px 24px rgba(40,50,100,.15)}
+.tile h3{font:1.3rem var(--serif);margin:0 0 .3rem;font-weight:400}
+.tile p{margin:0;color:var(--muted);font-size:.95rem;line-height:1.5}
+.acc details{background:var(--card);border:2px solid var(--line);border-left:8px solid var(--pc);border-radius:6px;margin:0 0 .7rem}
+.acc summary{font:1.15rem var(--serif);padding:.9rem 1.1rem;cursor:pointer}
+.acc details[open] summary{color:var(--pc)}
+.acc details p{margin:0;padding:0 1.1rem 1rem;color:var(--muted)}
+h2{font:1.7rem/1.2 var(--serif);margin:2.2rem 0 .8rem;font-weight:400}
+.note{background:var(--card);border:2px dashed var(--line);padding:1rem 1.2rem;border-radius:6px;color:var(--muted);font-size:.96rem;margin:1.4rem 0 0}
+.pick{display:flex;flex-wrap:wrap;gap:.5rem;margin:0 0 1.2rem}
+.pick a{font:500 .98rem var(--sans);color:var(--ink);background:var(--card);border:2px solid var(--line);border-radius:999px;padding:.45rem 1rem .45rem .6rem;text-decoration:none;display:inline-flex;align-items:center;gap:.5rem}
+.pick a:hover{border-color:var(--pc)}
+.pick i{width:18px;height:18px;border-radius:50%;display:block;border:2px solid rgba(255,255,255,.8);box-shadow:0 0 0 1px var(--line)}
+.card{border-radius:10px;padding:clamp(1.4rem,4vw,2.6rem);display:grid;gap:1.4rem 2.4rem}
+@media (min-width:760px){.card{grid-template-columns:190px minmax(0,1fr)}}
+.card svg{width:100%;max-width:180px;fill:none;stroke:currentColor;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+.card h3{font:clamp(2rem,5vw,3.1rem)/1.1 var(--serif);margin:0;font-weight:400}
+.card .sd{font-weight:600;margin:.2rem 0 1rem;font-size:1.15rem}
+.card p{margin:0 0 .9rem;max-width:56ch}
+.card dl{margin:0}.card .row{display:grid;gap:.1rem 1.5rem;padding:.55rem 0;border-top:1px solid rgba(127,127,127,.45)}
+@media (min-width:640px){.card .row{grid-template-columns:8rem minmax(0,1fr)}}
+.card dt{font-weight:600;font-size:.92rem}.card dd{margin:0}
+.nav2{display:flex;justify-content:space-between;gap:.6rem;flex-wrap:wrap;margin-top:1.2rem}
+.box{background:var(--card);border:2px solid var(--line);border-radius:10px;padding:1.3rem}
+.opts{display:grid;gap:.6rem;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));margin:1rem 0}
+.opts .b{background:var(--card);color:var(--ink);border:2px solid var(--line)}
+.opts .ok{border-color:#1F8A5B;background:#DDF5E8;color:#0E4A2E}
+.opts .no{border-color:#C0392B;background:#FBE0DC;color:#6B1A12}
+.neck{display:flex;flex-wrap:wrap;gap:6px;min-height:46px;padding:.7rem;background:var(--bg);border-radius:8px;margin:1rem 0;align-items:center}
+.neck i{width:26px;height:26px;border-radius:50%;box-shadow:inset 0 0 0 1px rgba(0,0,0,.25),inset -3px -3px 5px rgba(0,0,0,.18)}
+.pal{display:flex;flex-wrap:wrap;gap:.5rem}
+.pal button{width:44px;height:44px;border-radius:50%;border:3px solid var(--card);box-shadow:0 0 0 2px var(--line);cursor:pointer}
+.pal button:hover{box-shadow:0 0 0 3px var(--pc)}
+.search{width:100%;font:1rem var(--sans);padding:.8rem 1rem;border:2px solid var(--line);border-radius:6px;background:var(--card);color:var(--ink);margin:0 0 1rem}
+.chk{display:grid;gap:.5rem;margin:.6rem 0}
+.chk label{display:flex;gap:.7rem;align-items:flex-start;background:var(--card);border:2px solid var(--line);border-radius:6px;padding:.7rem .9rem;cursor:pointer}
+.chk input{width:20px;height:20px;margin-top:.25rem;accent-color:var(--pc)}
+.help{background:#1F2A5C;color:#fff;padding:1.3rem 1.5rem;border-radius:8px;margin-top:1.6rem}
+.help b{font:clamp(1.8rem,6vw,2.6rem) var(--serif);color:var(--gold);font-weight:400;display:block}
+.help p{margin:0;color:#D8DBEA}
+footer{border-top:1px solid var(--line);padding:2rem 0 3rem;color:var(--muted);font-size:.92rem}footer p{margin:0 0 .5rem;max-width:72ch}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+<a class="brand" href="#inicio">Raízes do Respeito</a>
+<nav id="nav" aria-label="Páginas do site"></nav>
+<button id="th" type="button">Tema escuro</button>
+</div></header>
+<main id="app"></main>
+<footer><div class="wrap">
+<p>Raízes do Respeito é um projeto de Trabalho de Conclusão de Curso sobre as religiões de matriz africana e o racismo religioso no Brasil. Para estudar mais: Abdias do Nascimento, Lélia Gonzalez, Silvio Almeida e Sidnei Nogueira.</p>
+<p>Símbolos e imagens sagradas só devem ser reproduzidos com crédito e, sempre que possível, com autorização das lideranças de terreiro. Axé.</p>
+</div></footer>
+<script>
+var $=function(s,r){return(r||document).querySelector(s)},app=$("#app");
+var sl=function(n){return n.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase()};
+var rnd=function(a){return a.slice().sort(function(){return Math.random()-.5})};
+var I={sword:'<path d="M32 6v40M22 46h20M32 46v12"/>',bow:'<path d="M20 8c20 10 20 38 0 48M20 8v48M20 32h30M44 26l6 6-6 6"/>',ossain:'<path d="M32 58V6M32 14c-8 0-12-4-12-8M32 14c8 0 12-4 12-8M32 26c-8 0-14-4-14-8M32 26c8 0 14-4 14-8M32 38c-6 0-10-3-10-6M32 38c6 0 10-3 10-6"/>',straw:'<path d="M32 6v52M24 14l8 12 8-12M20 28l12 14 12-14M18 42l14 16 14-16"/>',rainbow:'<path d="M8 50a24 24 0 0 1 48 0M16 50a16 16 0 0 1 32 0M24 50a8 8 0 0 1 16 0"/>',axe:'<path d="M32 8v50M32 14L12 8v22l20-6M32 14l20-6v22l-20-6"/>',bolt:'<path d="M38 6L16 36h14l-6 22 24-32H34z"/>',fan:'<circle cx="32" cy="24" r="16"/><path d="M32 40v20M26 24h12M32 18v12"/>',wave:'<path d="M6 22q6-8 13 0t13 0 13 0 13 0M6 36q6-8 13 0t13 0 13 0 13 0M6 50q6-8 13 0t13 0 13 0 13 0"/>',ibiri:'<path d="M24 8c-10 14-10 30 4 50M32 8c-8 14-8 30 4 50M40 8c-6 14-6 30 4 50"/>',staff:'<path d="M32 58V20M14 20a18 18 0 0 1 36 0zM22 20v-6M32 20v-10M42 20v-6"/>',ogo:'<path d="M36 58V22c0-8-8-10-12-4"/><circle cx="22" cy="14" r="5"/>'};
+var O=[
+{n:"Exu",a:"#B3261E",b:"#14110F",d:"Mensageiro, caminhos e comunicação",c:"Vermelho e preto",s:"ogo",y:"Ogó, o bastão curvo",sd:"Laroyê!",t:"Primeiro a ser saudado, porque leva as mensagens aos outros orixás e abre os caminhos. Não é o diabo cristão: essa confusão nasceu da perseguição.",sy:"Não tem equivalente católico"},
+{n:"Ogum",a:"#1B3A8A",b:"#0E1F4D",d:"Ferro, guerra, tecnologia e trabalho",c:"Azul-escuro (verde em algumas casas)",s:"sword",y:"Espada e ferramentas de ferro",sd:"Ogunhê!",t:"Orixá guerreiro que abre caminhos com a espada. Protege quem trabalha com ferro e quem luta por justiça.",sy:"São Jorge ou Santo Antônio, conforme a região"},
+{n:"Oxóssi",a:"#2E7D4F",b:"#123D26",d:"Caça, floresta e fartura",c:"Verde e azul-turquesa",s:"bow",y:"Ofá, arco e flecha",sd:"Okê arô!",t:"Rei dos caçadores, garante o sustento da comunidade. Ligado à mata e à busca de conhecimento, com uma única flecha certeira.",sy:"São Sebastião ou São Jorge, conforme a região"},
+{n:"Ossain",a:"#3F7A3A",b:"#1C3A1A",d:"Folhas, ervas e cura",c:"Verde e branco",s:"ossain",y:"Opá, haste de ferro com sete pontas e um pássaro",sd:"Ewé ô!",t:"Dono das folhas e de seus segredos. Sem ele não há banho, remédio nem ritual.",sy:"Em algumas regiões, São Benedito"},
+{n:"Omolu",a:"#2B2B2B",b:"#7A1F1F",d:"Saúde, doença e cura",c:"Preto, vermelho e branco",s:"straw",y:"Xaxará, feixe de palha da costa",sd:"Atotô!",t:"Orixá da terra e da cura. Seu corpo é coberto de palha para ser respeitado e protegido.",sy:"São Lázaro ou São Roque"},
+{n:"Oxumarê",a:"#2E8B57",b:"#C58A12",d:"Arco-íris, ciclos e continuidade",c:"Verde e amarelo",s:"rainbow",y:"Serpente e arco-íris",sd:"Arroboboi!",t:"Liga o céu e a terra, a água e a vida. Ensina que tudo se renova em ciclos.",sy:"São Bartolomeu"},
+{n:"Xangô",a:"#A52A1E",b:"#5C130E",d:"Justiça, trovão e fogo",c:"Vermelho e branco",s:"axe",y:"Oxé, machado de duas lâminas",sd:"Kaô kabiecilê!",t:"Rei e juiz, que julga com o machado de duas lâminas. Orixá do trovão, da justiça e da liderança.",sy:"São Jerônimo"},
+{n:"Iansã",a:"#C0392B",b:"#6B2D1A",d:"Ventos, raios e tempestades",c:"Vermelho (marrom em algumas casas)",s:"bolt",y:"Eruexim e espada",sd:"Eparrey!",t:"Guerreira dos ventos e das tempestades, que conduz os espíritos dos mortos. Coragem e transformação.",sy:"Santa Bárbara"},
+{n:"Oxum",a:"#E0A81E",b:"#B87F0A",l:1,d:"Águas doces, amor, beleza e fertilidade",c:"Amarelo e dourado",s:"fan",y:"Abebé dourado, com espelho",sd:"Ora yê yê ô!",t:"Dona dos rios e cachoeiras, do ouro e da beleza. Cuida do amor, da fertilidade e da prosperidade.",sy:"Nossa Senhora Aparecida ou da Conceição"},
+{n:"Iemanjá",a:"#8EC1EA",b:"#3F7DB5",l:1,d:"Mar, maternidade e família",c:"Azul-claro e branco",s:"wave",y:"Abebé prateado",sd:"Odô iyá!",t:"Mãe das águas salgadas e de muitos orixás. Protege famílias e pescadores, e recebe flores nas praias em dezembro e fevereiro.",sy:"Nossa Senhora dos Navegantes"},
+{n:"Nanã",a:"#6A4C93",b:"#2E2147",d:"Lama, ancestralidade e memória",c:"Lilás, roxo e branco",s:"ibiri",y:"Ibiri, feixe de ramos curvo",sd:"Saluba!",t:"A mais antiga dos orixás das águas, dona da lama de onde veio a humanidade. Guarda a memória dos ancestrais.",sy:"Sant’Ana"},
+{n:"Oxalá",a:"#F4F6FC",b:"#AEB9D6",l:1,d:"Criação, paz e pureza",c:"Branco",s:"staff",y:"Opaxorô, cajado de metal",sd:"Epa babá!",t:"O orixá da criação, o mais velho e respeitado. Seu branco é paz e serenidade, e suas festas pedem silêncio.",sy:"Senhor do Bonfim ou Jesus Cristo, conforme a região"}];
+var P={
+fundamentos:{t:"Fundamentos",c:"#A8680F",i:"Cinco ideias para entender o que está por trás de qualquer terreiro.",x:[
+["Axé","A força vital que sustenta tudo o que existe. Ela circula pelas pessoas, orixás, plantas, águas e objetos sagrados, e é renovada nos rituais."],
+["Olorum e Zâmbi","O ser supremo, criador de tudo: Olorum (ou Olodumare) no Candomblé de origem iorubá e Zâmbi nas casas de origem banto. Os orixás são os intermediários."],
+["Orixás, voduns e inquices","Divindades ligadas às forças da natureza e a qualidades humanas. Os nomes mudam conforme o povo de origem: orixás (iorubá), voduns (jeje) e inquices (banto)."],
+["Ancestrais","Os antepassados, os eguns, são respeitados e lembrados. Em algumas casas, eles têm ritos próprios, separados dos ritos dos orixás."],
+["Natureza e comunidade","Folhas, água, terra e fogo são sagrados. O ditado iorubá “kò sí ewé, kò sí òrìṣà” diz que sem folha não há orixá. E tudo é vivido em comunidade: o terreiro é uma família."]]},
+tradicoes:{t:"Tradições",c:"#2F5BD3",i:"Cada religião nasceu de um encontro de povos e de um jeito próprio de resistir.",x:[
+["Candomblé","Organizado em nações. Ketu (Nagô) cultua orixás, em iorubá. Jeje cultua voduns, em fon. Angola cultua inquices, em quimbundo. É a que mais conserva línguas e cantos africanos."],
+["Umbanda","Nascida no Brasil no início do século XX, junta matrizes africanas, indígenas e cristãs. Trabalha com caboclos, pretos-velhos, crianças, baianos e marinheiros, em giras abertas, com foco na caridade."],
+["Quimbanda","Culto a Exus e Pombagiras, entidades de rua e de encruzilhada, ligadas à proteção, à justiça e aos caminhos. Costuma ser demonizada, mas não é culto ao mal."],
+["Tambor de Mina","Do Maranhão e do Pará, de matriz jeje e nagô. Cultua voduns e entidades, com cantos e toques próprios."],
+["Batuque","Do Rio Grande do Sul. Organizado em nações, como Oyó, Jeje, Ijexá, Cabinda e Nagô, cultua orixás com tambores e oferendas."],
+["Xangô do Recife","A forma pernambucana do culto aos orixás, de matriz nagô, com festas e cantos que marcam a cultura da cidade."]]},
+culto:{t:"O culto e o terreiro",c:"#C8452F",i:"Casa de culto, escola, acolhimento e comunidade.",x:[
+["O terreiro","Também chamado de roça, ilê ou casa. Tem o barracão, onde acontecem as festas públicas, as casas dos orixás e a área verde com plantas sagradas. Muitas partes são restritas a iniciados."],
+["Ialorixá e babalorixá","A mãe e o pai de santo, que lideram a casa, guardam os fundamentos e conduzem as iniciações."],
+["Equede e ogã","A equede cuida dos orixás e dos iniciados nas cerimônias. O ogã protege e serve à casa, e os alabês, chefes dos tocadores, conduzem os atabaques."],
+["Abiã, iaô e ebomi","Abiã é quem frequenta e ainda não se iniciou. Iaô é o filho ou filha de santo recém-iniciado. Ebomi é quem já cumpriu a obrigação de sete anos."],
+["Música e dança","Os atabaques rum, rumpi e lê, com o agogô, chamam os orixás. Cada orixá tem toques, cantos e coreografias que contam sua história."],
+["Transe","Quando o orixá se manifesta no corpo de um iniciado, é um momento sagrado, recebido com respeito, roupas próprias e saudação da comunidade."]]},
+aderecos:{t:"Os adereços",c:"#8A4FC7",i:"Cada peça é um objeto sagrado, preparado com ritual. Não é fantasia nem enfeite.",x:[
+["Guias","Fios de contas nas cores do orixá. Protegem e identificam quem os usa, e são consagrados antes do uso."],
+["Roupas de ração","Saias rodadas, batas de renda e calças brancas usadas no dia a dia da casa. O branco é a cor da paz e de Oxalá."],
+["Ojá e pano da costa","O ojá é o pano amarrado na cabeça e o pano da costa é jogado sobre o ombro. Ambos marcam respeito e posição na casa."],
+["Contra-egum","Fio de palha da costa trançado, usado no braço por iniciados para proteção em certas cerimônias."],
+["Idés e brajás","O idé é o bracelete de metal ou miçangas. O brajá é um colar longo de contas ou búzios. Ambos fazem parte da identidade do iniciado."],
+["Ferramentas dos orixás","Espada de Ogum, abebé de Oxum e de Iemanjá, oxé de Xangô, eruexim de Iansã e opaxorô de Oxalá aparecem nas cerimônias e nas imagens."]]},
+rituais:{t:"Os rituais",c:"#D4660F",i:"Alguns são públicos, outros são reservados aos iniciados.",x:[
+["Xirê","A roda de cantos e danças em que cada orixá é saudado, em geral começando por Exu e terminando em Oxalá, embora a ordem varie por casa."],
+["Padê de Exu","Oferenda feita a Exu no início dos rituais para que ele abra os caminhos e leve as mensagens aos outros orixás."],
+["Jogo de búzios","O oráculo em que o sacerdote lança búzios e interpreta as respostas dos orixás para orientar quem o consulta."],
+["Ebó e oferendas","Comida, bebida, flores e outros elementos oferecidos para agradecer, pedir equilíbrio ou renovar a energia. Em alguns rituais há sacrifício de animais, ligado à alimentação sagrada da comunidade, e o STF reconheceu essa prática como constitucional (2019)."],
+["Banho de ewé","Folhas maceradas em água (amassi) usadas para banhos de limpeza, cura e consagração."],
+["Iniciação e obrigações","A iniciação inclui um período de recolhimento e aprendizado. Depois, a pessoa renova seus compromissos com o orixá nas obrigações de 1, 3 e 7 anos."],
+["Festas públicas","Lavagem do Bonfim (Oxalá), festa de Iemanjá em 2 de fevereiro, banquete de Omolu (Olubajé) e giras de Umbanda abertas ao público."]]},
+respeito:{t:"Respeito e direitos",c:"#1F2A5C",i:"Não é intolerância. É racismo religioso.",x:[
+["Por que racismo religioso","Os ataques atingem quase só religiões trazidas por pessoas negras escravizadas. Por isso Sidnei Nogueira e Hédio Silva Jr. falam em racismo religioso: a fé do povo negro foi criminalizada pelo Código Penal de 1890 e perseguida pela polícia até o século XX."],
+["Constituição, art. 5º, VI e XLII","Garante a liberdade de crença e a proteção dos locais de culto. O racismo é crime inafiançável e imprescritível."],
+["Leis 7.716/1989 e 14.532/2023","A primeira pune a discriminação por raça, cor, etnia, religião ou procedência nacional. A segunda equiparou a injúria racial ao racismo."],
+["Lei 11.635/2007","Institui o Dia Nacional de Combate à Intolerância Religiosa, em 21 de janeiro, em memória de Mãe Gilda de Ogum."],
+["Código Penal, art. 208","Crime de ultraje a culto: escarnecer de alguém por sua religião, impedir ou perturbar cerimônia ou vilipendiar objeto de culto."]]},
+glossario:{t:"Glossário",c:"#1D8FA0",i:"Palavras que você vai ouvir no terreiro.",x:[
+["Abebé","Leque em forma de espelho, símbolo de Oxum e de Iemanjá."],["Adjá","Sineta de metal usada para chamar os orixás."],["Axé","Força vital; também a saudação e o nome da comunidade da casa."],["Barracão","Salão onde acontecem as festas públicas."],["Ebó","Oferenda ritual para agradecer ou restabelecer o equilíbrio."],["Egum","Espírito de ancestral."],["Ewé","Folha sagrada, base dos banhos e remédios do terreiro."],["Fundamento","Conhecimento sagrado e reservado, transmitido aos iniciados."],["Quizila","Interdito de um orixá ou pessoa, como um alimento ou ação a evitar."],["Roncó","Quarto de recolhimento onde ficam os iniciados."],["Xirê","Roda de cantos e danças que saúdam os orixás."]]}};
+var NAV=["fundamentos","tradicoes","orixas","culto","aderecos","rituais","respeito","glossario"];
+P.orixas={t:"Os orixás",c:"#1F8A5B",i:"Escolha um orixá para abrir sua página e conhecer seu domínio, cores, símbolo e saudação."};
+function ban(t,i,c){app.style.setProperty("--pc",c);document.documentElement.style.setProperty("--pc",c);return'<div class="ban"><div class="wrap"><h1>'+t+'</h1><p>'+i+'</p></div></div>'}
+function acc(x){return'<div class="acc">'+x.map(function(e,k){return'<details'+(k?"":" open")+'><summary>'+e[0]+'</summary><p>'+e[1]+'</p></details>'}).join("")+'</div>'}
+function wrap(h){return'<div class="wrap">'+h+'</div>'}
+function pick(){return'<div class="pick">'+O.map(function(o){return'<a href="#orixa-'+sl(o.n)+'"><i style="background:linear-gradient(135deg,'+o.a+','+o.b+')"></i>'+o.n+'</a>'}).join("")+'</div>'}
+function home(){app.style.setProperty("--pc","#2F5BD3");document.documentElement.style.setProperty("--pc","#2F5BD3");
+app.innerHTML='<div class="hero"><div class="wrap"><h1>Conhecer o axé é o primeiro passo para respeitar.</h1><p>Candomblé, Umbanda, Tambor de Mina, Batuque e outras religiões de matriz africana guardam memória, ancestralidade e resistência. Escolha uma página e aprenda.</p><a class="b" href="#orixas">Conhecer os orixás</a> <button class="b o" id="sort" type="button">Sortear um orixá</button><div id="sorted" aria-live="polite" style="margin-top:1.2rem"></div></div></div><div class="band"></div><div class="wrap" style="padding-top:2.4rem"><div class="tiles">'+NAV.map(function(k){return'<a class="tile" href="#'+k+'" style="--pc:'+P[k].c+'"><h3>'+P[k].t+'</h3><p>'+P[k].i+'</p></a>'}).join("")+'</div></div>';
+$("#sort").onclick=function(){var o=rnd(O)[0];$("#sorted").innerHTML='<a class="tile" style="max-width:420px;border-top-color:'+o.a+'" href="#orixa-'+sl(o.n)+'"><h3>'+o.n+' · '+o.sd+'</h3><p>'+o.d+'. Toque para abrir a página.</p></a>'}}
+function orixa(i){var o=O[i],f=o.l?"#14151C":"#fff",pv=O[(i+11)%12],nx=O[(i+1)%12];
+app.innerHTML=ban(o.n,o.sd+" "+o.d+".",o.n==="Oxalá"?"#5A6BA8":o.b)+wrap('<div class="card" style="background:linear-gradient(135deg,'+o.a+','+o.b+');color:'+f+'"><svg viewBox="0 0 64 64" aria-hidden="true">'+I[o.s]+'</svg><div><h3>'+o.n+'</h3><p class="sd">'+o.sd+'</p><p>'+o.t+'</p><dl><div class="row"><dt>Domínio</dt><dd>'+o.d+'</dd></div><div class="row"><dt>Cores</dt><dd>'+o.c+'</dd></div><div class="row"><dt>Símbolo</dt><dd>'+o.y+'</dd></div><div class="row"><dt>Sincretismo</dt><dd>'+o.sy+'</dd></div></dl></div></div><div class="nav2"><a class="b o" href="#orixa-'+sl(pv.n)+'">Anterior: '+pv.n+'</a><a class="b o" href="#orixas">Todos os orixás</a><a class="b o" href="#orixa-'+sl(nx.n)+'">Próximo: '+nx.n+'</a></div><p class="note">Nomes, cores, símbolos e sincretismos variam entre nações, casas e regiões. Este é um panorama didático, com o que é público.</p>')}
+function quiz(box){var Q=rnd(O).slice(0,5),q=0,s=0;
+function go(){if(q==5){box.innerHTML='<p><strong>Você acertou '+s+' de 5.</strong></p><button class="b" id="qr" type="button">Jogar de novo</button>';$("#qr").onclick=function(){quiz(box)};return}
+var o=Q[q],ch=rnd(rnd(O).filter(function(x){return x!==o}).slice(0,3).concat(o));
+box.innerHTML='<p>Pergunta '+(q+1)+' de 5: quem é saudado com <strong>“'+o.sd+'”</strong>?</p><div class="opts"></div><p class="fb" aria-live="polite"></p>';
+ch.forEach(function(x){var b=document.createElement("button");b.type="button";b.className="b";b.textContent=x.n;b.onclick=function(){var ok=x===o;if(ok)s++;b.className="b "+(ok?"ok":"no");[].forEach.call($(".opts",box).children,function(y){y.disabled=true;if(y.textContent===o.n)y.className="b ok"});$(".fb",box).innerHTML=(ok?"Isso mesmo! ":"Não foi dessa vez. ")+"É "+o.n+". <button class='b' id='nx' type='button'>"+(q==4?"Ver resultado":"Próxima")+"</button>";$("#nx").onclick=function(){q++;go()}};$(".opts",box).appendChild(b)})}
+go()}
+function beads(box){var C=[["#1B3A8A","Azul-escuro (Ogum)"],["#2E7D4F","Verde (Oxóssi)"],["#C0392B","Vermelho (Xangô e Iansã)"],["#E0A81E","Amarelo (Oxum)"],["#FFFFFF","Branco (Oxalá)"],["#6A4C93","Roxo (Nanã)"],["#8EC1EA","Azul-claro (Iemanjá)"],["#222222","Preto (Omolu e Exu)"]],st=[];
+function draw(){var t={};st.forEach(function(k){t[C[k][1]]=(t[C[k][1]]||0)+1});
+box.innerHTML='<p>Toque nas cores para enfiar as contas e montar sua guia.</p><div class="pal">'+C.map(function(c,k){return'<button type="button" data-k="'+k+'" aria-label="'+c[1]+'" title="'+c[1]+'" style="background:'+c[0]+'"></button>'}).join("")+'</div><div class="neck" aria-live="polite">'+(st.length?st.map(function(k){return'<i style="background:'+C[k][0]+'"></i>'}).join(""):"<span style='color:var(--muted)'>Sua guia está vazia.</span>")+'</div><p style="color:var(--muted);margin:0 0 .8rem">'+(st.length?Object.keys(t).map(function(k){return t[k]+" × "+k}).join(", "):"")+'</p><button class="b o" id="un" type="button">Desfazer</button> <button class="b o" id="cl" type="button">Limpar</button>';
+[].forEach.call(box.querySelectorAll(".pal button"),function(b){b.onclick=function(){if(st.length<30){st.push(+b.dataset.k);draw()}}});
+$("#un").onclick=function(){st.pop();draw()};$("#cl").onclick=function(){st=[];draw()}}
+draw()}
+function render(){var id=(location.hash.slice(1)||"inicio"),p=P[id],m=/^orixa-(.+)$/.exec(id);
+NAV.forEach(function(k){var a=$('#nav a[href="#'+k+'"]');if(a){if(k===id||(m&&k==="orixas"))a.setAttribute("aria-current","page");else a.removeAttribute("aria-current")}});
+var i=-1;if(m){O.forEach(function(o,k){if(sl(o.n)===m[1])i=k})}
+if(i>=0){orixa(i);document.title=O[i].n+" | Raízes do Respeito"}
+else if(!p){home();document.title="Raízes do Respeito: religiões de matriz africana"}
+else{document.title=p.t+" | Raízes do Respeito";
+if(id==="orixas"){app.innerHTML=ban(p.t,p.i,p.c)+wrap(pick()+'<h2>Teste: quem é saudado assim?</h2><div class="box" id="qz"></div>');quiz($("#qz"))}
+else if(id==="glossario"){app.innerHTML=ban(p.t,p.i,p.c)+wrap('<input class="search" id="q" type="search" placeholder="Buscar uma palavra" aria-label="Buscar no glossário"><div class="acc" id="gl"></div>');
+var f=function(){var v=sl($("#q").value);$("#gl").innerHTML=p.x.filter(function(e){return sl(e[0]+e[1]).indexOf(v)>-1}).map(function(e){return'<details open><summary>'+e[0]+'</summary><p>'+e[1]+'</p></details>'}).join("")||"<p class='note'>Nenhuma palavra encontrada.</p>"};$("#q").oninput=f;f()}
+else if(id==="respeito"){app.innerHTML=ban(p.t,p.i,p.c)+wrap(acc(p.x)+'<h2>Antes de visitar um terreiro</h2><div class="chk" id="ck">'+["Peço licença para entrar e sigo as orientações da casa.","Uso roupa discreta, de preferência clara.","Não fotografo nem filmo sem autorização.","Não toco em objetos sagrados nem nos adereços das pessoas.","Respeito os momentos de silêncio e as áreas restritas."].map(function(t){return'<label><input type="checkbox"><span>'+t+'</span></label>'}).join("")+'</div><p id="ct" aria-live="polite" style="color:var(--muted)">0 de 5 cuidados marcados.</p><div class="help"><b>Disque 100</b><p>Denúncias de violações de direitos humanos, gratuito. Em emergência, ligue 190. Guarde provas e registre boletim de ocorrência.</p></div><p class="note">Este resumo não substitui orientação jurídica. Confira as leis no site do Planalto.</p>');
+$("#ck").onchange=function(){$("#ct").textContent=document.querySelectorAll("#ck input:checked").length+" de 5 cuidados marcados."}}
+else app.innerHTML=ban(p.t,p.i,p.c)+wrap(acc(p.x)+'<p class="note">Cada casa e cada nação tem seu jeito. Aqui está o que é público: o aprendizado completo acontece dentro do terreiro.</p>')}
+window.scrollTo(0,0)}
+$("#nav").innerHTML=NAV.map(function(k){return'<a href="#'+k+'">'+P[k].t+'</a>'}).join("");
+$("#th").onclick=function(){var d=document.documentElement,x=d.getAttribute("data-theme")==="dark";if(x)d.removeAttribute("data-theme");else d.setAttribute("data-theme","dark");this.textContent=x?"Tema escuro":"Tema claro"};
+window.addEventListener("hashchange",render);render();
+</script>
+</body>
+</html>
